@@ -1,0 +1,119 @@
+/* 
+Hold design variables
+*/
+
+:root {
+    /*Surface*/
+    --bg: #ece8de;
+    --key: #fffefa;
+    --key-edge: #eeeae1;
+    --rule: #ddd8cb;
+    --well: #f3f0e8;
+    --well-edge: #dfdacd;
+    --panel: #f6f3ec;
+
+    /* text */
+    --ink: #24231f;
+    --muted: #57554f;
+    --faint: #6a675f;
+
+    /* keycap colors*/
+    --blue: #3a9bea;
+    --blue-shade: #2b7fc4;
+    --blue-ink: #10161c;
+    --blue-text: #1a6fc4;
+    --blue-tint: #dcebfa;
+
+    --green: #43b653;
+    --green-shade: #2f9440;
+    --green-ink: #10160f;
+    --green-text: #287a39;
+    --green-tint: #e6f4e8;
+    
+    --red: #e8564b;
+    --red-shade: #c53f35;
+    --red-ink: #1a0c0a;
+    --red-text: #c8372d;
+    --red-tint: #fce3e0;
+
+    --yellow: #f5b82e;
+    --yellow-shade: #d99b14;
+    --yellow-ink: #24231f;
+    --yellow-text: #9a6200;
+    --yellow-tint: #fdefc8;
+
+    --purple: #9b6bd3;
+    --purple-shade: #7e52b8;
+    --purple-ink: #140b1d;
+    --purple-text: #7a45b5;
+    --purple-tint: #ece2f8;
+
+    --gray: #d2cfc5;
+    --gray-shade: #b7b3a8;
+    --gray-ink: #24231f;
+    --gray-text: #3e3c37;
+    --gray-tint: #e6e2d8;
+
+    --dark: #24231f;
+    --dark-shade: #000;
+    --dark-ink: #f6f3eb;
+    --dark-text: ;
+    --dark-tint: ;
+
+    /* font */
+    --font-body: "Inter", system-ui, sans-serif;
+    --font-head: "Space Grotesk", "Inter", system-ui, sans-serif;
+    --font-pixel: "Jersey 10", "Space Grotesk", monospace;
+
+    /* shapes */
+    --radius-lg: 20px;
+    --radius: 16px;
+    --radius-sm: 12px;
+    --radius-xs: 9px;
+    --page-width: 1040px;
+    --gap: 18px;
+
+}
+
+.c-blue {
+    --c: var(--blue);
+    --c-shade: var(--blue-shade);
+    --c-ink: var(--blue-ink);
+    --c-text: var(--blue-text);
+    --c-tint: var(--blue-tint)}
+.c-green    {
+    --c: var(--green);
+    --c-shade: var(--green-shade);
+    --c-ink: var(--green-ink);
+    --c-text: var(--green-text);
+    --c-tint: var(--green-tint)}
+.c-red  {
+    --c: var(--red);
+    --c-shade: var(--red-shade);
+    --c-ink: var(--red-ink);
+    --c-text: var(--red-text);
+    --c-tint: var(--red-tint)}
+.c-yellow   {
+    --c: var(--yellow);
+    --c-shade: var(--yellow-shade);
+    --c-ink: var(--yellow-ink);
+    --c-text: var(--yellow-text);
+    --c-tint: var(--yellow-tint)}
+.c-purple   {
+    --c: var(--purple);
+    --c-shade: var(--purple-shade);
+    --c-ink: var(--purple-ink);
+    --c-text: var(--purple-text);
+    --c-tint: var(--purple-tint)}
+.c-gray {
+    --c: var(--gray);
+    --c-shade: var(--gray-shade);
+    --c-ink: var(--gray-ink);
+    --c-text: var(--gray-text);
+    --c-tint: var(--gray-tint)}
+.c-dark {
+    --c: var(--dark);
+    --c-shade: var(--dark-shade);
+    --c-ink: var(--dark-ink);
+    --c-text: var(--dark-text);
+    --c-tint: var(--dark-tint)}

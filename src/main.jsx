@@ -1,6 +1,20 @@
+/*
+Renders the App component which lives in app.jsx
+*/
+
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import './index.css'
+
+// Fonts are bundled with the site, so no requests go to Google Fonts.
+import "@fontsource/inter/400.css";
+import "@fontsource/inter/500.css";
+import "@fontsource/inter/600.css";
+import "@fontsource/space-grotesk/500.css";
+import "@fontsource/space-grotesk/600.css";
+import "@fontsource/space-grotesk/700.css";
+import "@fontsource/jersey-10/400.css";
+import "./styles/App.css"
+import './styles/tokens.css'
 import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
