@@ -69,10 +69,11 @@ body {
 
 .lab-banner {
     display: grid;
-    grid-template-columns: 1fr 160px;
+    grid-template-columns: minmax(0, 1fr) 160px;
     align-items: center;
     padding: 32px 36px;
     gap: 28px;
+    border-radius: 22px;
 }
 
 .lab-banner__art {
