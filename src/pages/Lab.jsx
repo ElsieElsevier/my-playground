@@ -34,8 +34,10 @@ function LabBanner() {
 
 const canOpen = (d) => d.panel && d.status !== "planned";
 
-
 function DemoCard ({ demo: d}) {
+
+    const openable = canOpen(d);
+
     return(
         <article className={`demo-card key-card lift c-${d.color}`}>
             <div className="demo-card__top">
@@ -59,9 +61,23 @@ function DemoCard ({ demo: d}) {
                     <li key={x}>{x}</li>
                     )}
                 </ul>
-                <span className="try-btn">Try Demo</span>
+                {openable ? (
+                    <span className="try-btn">Try Demo</span>
+                ) : (
+                    <span className="try-btn try-btn--off">
+                        {d.status === "building" ? "In development" : "Not started"}
+                    </span>
+                    )}
             </div>
         </article>
+    )
+}
+
+function Browse() {
+    return(
+        <div className="demo-grid">
+            {demos.map((d) => <DemoCard key={d.id} demo={d} />)}
+        </div>
     )
 }
 
@@ -69,7 +85,7 @@ export default function Lab() {
     return(
         <main className="page">
             <LabBanner />
-                <DemoCard demo={demos[0]} />
+            <Browse />
             <Footer />
         </main>
     )
