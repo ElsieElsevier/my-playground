@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { lab } from "../content.js"
-import { Dots, Footer, Icon } from "../components/ui.jsx"
+import { Dots, Footer, Icon, TopBar } from "../components/ui.jsx"
 import { demos, statuses } from "../lab/demos.js"
+import { useParams, Navigate, Link } from "react-router";
 
 function StatusPill ({ status }) {
     const s = statuses[status]
@@ -62,7 +63,10 @@ function DemoCard ({ demo: d}) {
                     )}
                 </ul>
                 {openable ? (
-                    <span className="try-btn">Try Demo</span>
+                    <Link to={`/lab/${d.id}`} className="try-btn">
+                        Try demo
+                        <span className="visually-hidden">{d.title}</span>
+                    </Link>
                 ) : (
                     <span className="try-btn try-btn--off">
                         {d.status === "building" ? "In development" : "Not started"}
@@ -113,10 +117,16 @@ function Browse() {
 
 export default function Lab() {
 
+    const { demoId } = useParams();
+    const open = demoId ? demos.find((d) => d.id === demoId) : null;
+
+    if (demoId && (!open || !canOpen(open))) return <Navigate to="/lab" replace />;
+
     return(
         <main className="page">
+            <TopBar crumb={open ? `lab / ${open.id}` : "lab"} />
             <LabBanner />
-            <Browse />
+            {open ? <h2>{open.title}</h2> : <Browse />}
             <Footer />
         </main>
     )

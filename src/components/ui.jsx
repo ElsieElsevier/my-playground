@@ -1,4 +1,5 @@
 import { site } from "../content.js";
+import { Link } from "react-router";
 
 // Dots
 export function Dots() {
@@ -92,3 +93,23 @@ export const Icon = {
     </svg>
   ),
 };
+
+export function Btn ({ to, href, children }) {
+  if (to) {
+    return <Link to={to} className="btn">{children}</Link>;
+  }
+  return <a href={href} className="btn">{children}</a>
+}
+
+export function TopBar({ crumb }) {
+  return(
+    <nav className="topbar" aria-label="Site">
+      <div className="topbar__left">
+        <Btn to="/">{Icon.back()}Hub</Btn>
+        <span className="crumb">
+          TBD / <span>{crumb}</span> 
+        </span>
+      </div>
+    </nav>
+  );
+}

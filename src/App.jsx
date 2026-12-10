@@ -3,10 +3,17 @@ The root component that arranges the major piecesa nd defines routes
 */
 
 import Lab from "./pages/Lab.jsx";
+import Hub from "./pages/Hub.jsx";
+import { Navigate, Route, Routes } from "react-router";
 
-const App = () => {
+function App() {
   return (
-    <Lab />
+    <Routes>
+      <Route path="/lab/:demoId?" element={<Lab />} />
+      <Route path="*" element={<Navigate to="/lab" replace />} />
+      <Route path="/" element={<Hub />} />
+    </Routes>
   )
 }
+
 export default App
