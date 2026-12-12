@@ -66,7 +66,7 @@ function DemoCard({ demo: d }) {
                 {openable ? (
                     <Link to={`/lab/${d.id}`} className="try-btn">
                         Try demo
-                        <span className="visually-hidden">{d.title}</span>
+                        <span className="visually-hidden"> {d.title}</span>
                     </Link>
                 ) : (
                     <span className="try-btn try-btn--off">
@@ -148,21 +148,21 @@ function DemoView({ demo }) {
                         <div className="stage__meta">
                             <StatusPill status={demo.status} />
                             <span className="stage__url">TBD/lab/{demo.id}</span>
-
-                            {demo.links && (
-                                <div className="btn-row">
-                                    {demo.links.map((l) => (
-                                        <Btn key={l.label} href={l.url} newTab>
-                                            {l.github && Icon.github()}
-                                            {l.label}
-                                        </Btn>
-                                    ))}
-                                </div>
-
-                            )}
                         </div>
                         <h2>{demo.title}</h2>
                         {demo.intro && <p>{demo.intro}</p>}
+                        {demo.links && (
+                                <div className="btn-row">
+                                    {demo.links.map((l) => l.to ? (
+                                        <Btn key={l.label} to={l.to}> {l.label}</Btn>
+                                    ) : (
+                                        <Btn key={l.label} href={l.url} newTab> 
+                                        {l.github && Icon.github()}
+                                        {l.label}
+                                        </Btn>
+                                    ))}
+                                </div>
+                            )}
                     </div>
 
                     <Btn to="/lab" className="stage__close">{Icon.close()}Close</Btn>
@@ -217,7 +217,7 @@ function DemoView({ demo }) {
                 )}
             </section>
 
-            <aside className="rail" aria-hidden="All demos">
+            <aside className="rail" aria-label="All demos">
                 <div className="rail__list">
                     <span className="eyebrow">Demos</span>
                     <ul>
@@ -250,7 +250,7 @@ function RailItem({ demo: d, current }) {
                 <span>
                     <span className="rail__dot" aria-hidden="true" />
                     {statuses[d.status].label}
-                    {current && " . open"}
+                    {current && " · open"}
                 </span>
             </span>
         </>

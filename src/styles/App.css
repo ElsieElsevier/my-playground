@@ -162,14 +162,6 @@ ul, ol {
   color: var(--muted);
 }
 
-.eyebrow {
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
 .demo-card {
     display: flex;
     flex-direction: column;
@@ -188,7 +180,6 @@ ul, ol {
     height: 46px;
     background: var(--c);
     border-radius: 11px;
-    align-items: center;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -232,7 +223,8 @@ ul, ol {
     flex-wrap: wrap;
     list-style: none;
     padding: 0;
-    font-size: 12.5px var(--muted);
+    font-size: 12.5px;
+    color: var(--muted);
     gap: 6px;
 }
 
@@ -325,8 +317,16 @@ ul, ol {
 }
 
 .filter:hover {
+    background: var(--key);
     transform: translateY(-2px);
     box-shadow: inset 0 -5px 0 var(--key-edge), 0 0 0 2px var(--c);
+}
+
+.filter[aria-pressed="true"],
+.filter[aria-pressed="true"]:hover {
+  background: var(--ink);
+  color: var(--bg);
+  box-shadow: inset 0 -3px 0 var(--dark-shade);
 }
 
 .filter__count {
@@ -365,14 +365,14 @@ ul, ol {
 .crumb {
     font-size: 14px;
     color: var(--faint);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .crumb span {
     color: var(--ink);
     font-weight: 500;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
 }
 
 .btn {
@@ -390,12 +390,13 @@ ul, ol {
     text-decoration: none;
     white-space: nowrap;
     cursor: pointer;
+    box-shadow: inset 0 -3px 0 var(--key-edge);
     transition: transform 0.12s ease, box-shadow 0.12s ease
 }
 
 .btn:hover {
     transform: translateY(2px);
-    box-shadow: inset 0 -1px, var(--key-edge);
+    box-shadow: inset 0 -1px var(--key-edge);
 }
 
 .btn svg {
@@ -497,7 +498,7 @@ ul, ol {
     gap: 12px;
 }
 
-.steps li > span:last-child {
+.steps li > span:last-child > span {
     font-size: 13.5px;
     color: var(--muted);
 }
@@ -588,7 +589,7 @@ ul, ol {
     color: var(--ink);
     text-decoration: none;
     border-left: 3px solid transparent;
-    transition: transform 0.12s ease, box-shadow 0.12s ease; 
+    transition: transform 0.12s ease, background-color 0.12s ease; 
 }
 
 .rail__item.is-current {
@@ -597,7 +598,7 @@ ul, ol {
 }
 
 a.rail__item:hover {
-    background: var(--bg);
+    background: var(--key);
     transform: translateX(3px);
 }
 
@@ -622,6 +623,14 @@ a.rail__item:hover {
 
 .rail__text b {
     font-size: 14px;
+}
+
+.rail__text span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    color: var(--faint);
 }
 
 .rail__how {
@@ -659,7 +668,6 @@ a.rail__item:hover {
 .flow__step {
     display: flex;
     flex-direction: column;
-    flex-wrap: wrap;
     gap: 2px;
     padding: 10px 14px;
     border-radius: 10px;

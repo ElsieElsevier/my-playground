@@ -31,8 +31,9 @@ export const demos = [
     ],
     links: [
       { label: "Source code", url: "https://github.com/ElsieElsevier/arrange.ly-wedding-seating-optimizer", github: true },
-      { label: "Project write-up", url: "https://jinbai.dev/projects" },
+      { label: "Project write-up", to: "/projects/arrangely" },
     ],
+    writeup: "Hosts describe guests in plain language; a local sentence-embedding model turns each description into a vector, and spectral clustering groups similar guests. It then fits groups to tables, keeping couples together, honoring keep-apart requests and seat limits, and evening out table sizes.",
   },
   {
     id: "cve-tracker",
@@ -72,7 +73,7 @@ export const statuses = {
 
 // How the Lab runs (the architecture card on the Lab page)
 export const labArchitecture = {
-  note: "Defined in Terraform, deployed with GitHub Actions",
+  note: "Planned architecture for live demo",
   steps: [
     { title: "Your browser", text: "the demo page" },
     { title: "CloudFront + WAF", text: "jinbai.dev/lab" },
