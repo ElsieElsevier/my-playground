@@ -1,5 +1,6 @@
 import { site } from "../content.js";
 import { Link } from "react-router";
+import { Fragment } from "react";
 
 // Dots
 export function Dots() {
@@ -94,11 +95,17 @@ export const Icon = {
   ),
 };
 
-export function Btn ({ to, href, children }) {
+export function Btn ({ to, href, newTab, className = "", children }) {
   if (to) {
-    return <Link to={to} className="btn">{children}</Link>;
+    return <Link to={to} className={`btn ${className}`}>{children}</Link>;
   }
-  return <a href={href} className="btn">{children}</a>
+  return (<a 
+    href={href} 
+    className={`btn ${className}`}
+    {...(newTab ? {target: "_blank", rel: "noopener noreferrer"} : {})}>
+      {children}
+      </a>
+    );
 }
 
 export function TopBar({ crumb }) {
@@ -112,4 +119,21 @@ export function TopBar({ crumb }) {
       </div>
     </nav>
   );
+}
+
+export function Flow({ steps }) {
+    return(
+        <div className="flow">
+            {steps.map((s, i) => (
+              <Fragment key={s.label}>
+                {i > 0 && <span className="flow__arrow" aria-hidden="true">→</span>}
+
+                <div className="flow__step">
+                    <b>{s.label}</b>
+                    <span>{s.detail}</span>
+                </div>
+              </Fragment>
+            ))}
+        </div>
+    )
 }
