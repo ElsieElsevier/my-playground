@@ -60,6 +60,8 @@ Hold design variables
     --dark-text: ;
     --dark-tint: ;
 
+      --arrow: #8c877b;
+
     /* font */
     --font-body: "Inter", system-ui, sans-serif;
     --font-head: "Space Grotesk", "Inter", system-ui, sans-serif;
