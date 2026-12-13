@@ -46,3 +46,12 @@
     font-size: 13.5px;
     color: var(--muted);
 }
+
+@media (max-width: 760px) {
+  .lab-how {
+    padding: 22px 20px 24px;
+  }
+  .lab-how__points {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
