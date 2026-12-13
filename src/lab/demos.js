@@ -76,7 +76,7 @@ export const labArchitecture = {
   note: "Planned architecture for live demo",
   steps: [
     { title: "Your browser", text: "the demo page" },
-    { title: "CloudFront + WAF", text: "jinbai.dev/lab" },
+    { title: "CloudFront + WAF", text: "my-playground.amplify.app/lab" },
     { title: "API Gateway", text: "rate-limited per demo" },
     { title: "AWS Lambda", text: "one function per demo" },
   ],
