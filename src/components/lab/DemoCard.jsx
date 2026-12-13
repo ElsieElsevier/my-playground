@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import { Icon } from "../ui.jsx";
 import { canOpen } from "../../lab/canOpen.js";
 import StatusPill from "./StatusPill.jsx";
+import "./DemoCard.css";
 
 export default function DemoCard({ demo: d }) {
     const openable = canOpen(d);

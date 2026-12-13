@@ -1,0 +1,48 @@
+.lab-how {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 26px 30px 28px;
+}
+
+.lab-how__head {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.lab-how__head span {
+    font-size: 14px;
+    color: var(--faint);
+}
+
+.lab-how h2 {
+    font-family: var(--font-head);
+    font-size: 24px;
+}
+
+.lab-how__points {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.lab-how__points div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 14px 16px;
+    border-radius: var(--radius-sm);
+    background: var(--panel);
+}
+
+.lab-how__points b {
+    font-size: 14.5px;
+}
+
+.lab-how__points span {
+    font-size: 13.5px;
+    color: var(--muted);
+}

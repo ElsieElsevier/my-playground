@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "./ArrangelyDemo.css";
 
 
 const SAMPLE_GUESTS = `Maya: bride's college roommate, loves hiking and photography (with Leo)
