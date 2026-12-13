@@ -81,8 +81,10 @@ export default function ArrangelyDemo() {
   const [phase, setPhase] = useState("idle");
 
   const { guests, problems } = parseGuests(text);
-  let inputError = null;
-  if (guests.length < 2) {
+    let inputError = null;
+  if (!Number.isInteger(tables) || !Number.isInteger(seats) || tables < 1 || seats < 1) {
+    inputError = "Tables and seats must be whole numbers, at least 1.";
+  } else if (guests.length < 2) {
     inputError = "Add at least two guests, one per line.";
   } else if (problems.length > 0) {
     inputError = problems[0];
