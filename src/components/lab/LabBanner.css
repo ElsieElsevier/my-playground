@@ -36,3 +36,12 @@
     gap: 12px;
 }
 
+@media (max-width: 760px) {
+  .lab-banner {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 24px 22px;
+  }
+  .lab-banner__art {
+    display: none;
+  }
+}

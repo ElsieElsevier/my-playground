@@ -71,3 +71,9 @@
     text-align: center;
     grid-column: 1 / -1;
 }
+
+@media (max-width: 760px) {
+  .demo-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

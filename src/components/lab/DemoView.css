@@ -199,3 +199,24 @@
     font-size: 12.5px;
     color: var(--muted);
 }
+
+/* Tablet */
+@media (max-width: 960px) {
+  .lab-play {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "stage" "rail";
+  }
+  .rail__how {
+    display: none;
+  }
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  .stage {
+    padding: 20px 18px 22px;
+  }
+  .stage__info {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
