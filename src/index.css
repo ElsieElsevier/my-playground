@@ -355,3 +355,60 @@ ul, ol {
     align-items: center;
     gap: 8px;
 }
+
+.topbar__title {
+	font-family: var(--font-head);
+	font-weight: 700;
+	font-size: 16px;
+	white-space: nowrap;
+}
+
+.footer__links {
+	display: flex;
+	gap: 16px;
+}
+
+.footer__links a {
+	color: var(--ink);
+	text-decoration: none;
+}
+
+.footer__links a:hover {
+	text-decoration: underline;
+}
+
+.intro {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	padding: 32px 36px;
+}
+
+.intro h1 {
+	font-family: var(--font-head);
+	font-size: clamp(28px, 4vw + 12px, 40px);
+}
+
+.intro p {
+	max-width: 640px;
+	color: var(--muted);
+}
+
+@keyframes fade-up {
+	from { opacity: 0; transform: translateY(8px); }
+	to   { opacity: 1; transform: none; }
+}
+
+.intro,
+.lab-browse,
+.lab-play {
+	animation: fade-up 0.35s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.intro,
+	.lab-browse,
+	.lab-play {
+		animation: none;
+	}
+}

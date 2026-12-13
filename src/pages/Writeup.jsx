@@ -1,6 +1,8 @@
 import { Navigate, useParams } from "react-router";
 import { demos } from "../lab/demos.js";
-import { Btn, Footer, Icon, TopBar } from "../components/ui.jsx";
+import { Btn, Footer, TopBar } from "../components/ui.jsx";
+import { Icon } from "../components/icons.jsx";
+
 
 export default function Writeup() {
 

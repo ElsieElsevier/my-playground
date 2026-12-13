@@ -1,16 +1,36 @@
-# React + Vite
+## Running it locally
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+You need [Node.js](https://nodejs.org/) installed.
 
-Currently, two official plugins are available:
+git clone https://github.com/ElsieElsevier/my-playground.git
+cd my-playground
+npm install
+npm run dev
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+Then open the address Vite prints (usually http://localhost:5173).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Project structure
 
-## Expanding the ESLint configuration
+```
+src/
+├── pages/            One component per route: Hub, About, Lab, Writeup
+├── components/       Shared UI: buttons, top bar, footer, icons
+│   └── lab/          Lab components, each with its own CSS file
+├── lab/              Project data, shared helpers and demo panels
+│   └── demos/        The Arrangely demo form
+├── content.js        Page text
+└── index.css         Global styles: colors, fonts, base layout
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Routes
+
+| URL | Page |
+| --- | --- |
+| `/` | Home |
+| `/about` | About |
+| `/lab` | All projects |
+| `/lab/:demoId` | One project's demo |
+| `/projects/:demoId` | One project's write-up |
+
+Unknown addresses redirect to `/lab`.

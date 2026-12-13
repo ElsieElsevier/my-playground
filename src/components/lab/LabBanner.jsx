@@ -1,6 +1,7 @@
 import { lab } from "../../content.js";
-import { Dots, Icon } from "../ui.jsx";
+import { Dots } from "../ui.jsx";
 import "./LabBanner.css";
+import { Icon } from "../icons.jsx";
 
 export default function LabBanner() {
     return (
