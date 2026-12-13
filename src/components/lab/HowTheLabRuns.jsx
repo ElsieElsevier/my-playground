@@ -1,5 +1,6 @@
 import { Flow } from "../ui.jsx";
 import { labArchitecture } from "../../lab/demos.js";
+import "./HowTheLabRuns.css";
 
 export default function HowTheLabRuns() {
     return (

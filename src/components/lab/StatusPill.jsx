@@ -1,4 +1,5 @@
 import { statuses } from "../../lab/demos.js";
+import "./StatusPill.css";
 
 export default function StatusPill({ status }) {
     const s = statuses[status]

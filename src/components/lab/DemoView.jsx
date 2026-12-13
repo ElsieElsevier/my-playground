@@ -3,7 +3,7 @@ import { demos, labArchitecture } from "../../lab/demos.js";
 import { panels } from "../../lab/panels.js";
 import StatusPill from "./StatusPill.jsx";
 import RailItem from "./RailItem.jsx";
-
+import "./DemoView.css";
 
 export default function DemoView({ demo }) {
 

@@ -3,6 +3,7 @@ import { lab } from "../../content.js";
 import { demos, statuses } from "../../lab/demos.js";
 import DemoCard from "./DemoCard.jsx";
 import HowTheLabRuns from "./HowTheLabRuns.jsx";
+import "./Browse.css";
 
 const FILTERS = ["all", "live", "building", "planned"];
 
