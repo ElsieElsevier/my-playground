@@ -1,8 +1,8 @@
 import { Link } from "react-router";
-import { Icon } from "../ui.jsx";
 import { statuses } from "../../lab/demos.js";
 import { canOpen } from "../../lab/canOpen.js";
 import "./RailItem.css";
+import { Icon } from "../icons.jsx";
 
 export default function RailItem({ demo: d, current }) {
     const body = (

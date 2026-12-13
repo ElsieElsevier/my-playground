@@ -1,8 +1,8 @@
 import { Link } from "react-router";
-import { Icon } from "../ui.jsx";
 import { canOpen } from "../../lab/canOpen.js";
 import StatusPill from "./StatusPill.jsx";
 import "./DemoCard.css";
+import { Icon } from "../icons.jsx";
 
 export default function DemoCard({ demo: d }) {
     const openable = canOpen(d);

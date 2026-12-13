@@ -1,9 +1,10 @@
-import { Btn, Icon } from "../ui.jsx";
+import { Btn } from "../ui.jsx";
 import { demos, labArchitecture } from "../../lab/demos.js";
 import { panels } from "../../lab/panels.js";
 import StatusPill from "./StatusPill.jsx";
 import RailItem from "./RailItem.jsx";
 import "./DemoView.css";
+import { Icon } from "../icons.jsx";
 
 export default function DemoView({ demo }) {
 
