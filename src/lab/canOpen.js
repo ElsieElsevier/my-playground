@@ -1,0 +1,1 @@
+export const canOpen = (d) => d.panel && d.status !== "planned";
